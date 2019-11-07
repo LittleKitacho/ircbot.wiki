@@ -8,7 +8,7 @@ None yet
 Literally everything
 
 ## Suggested
-None yet.  Create an [issue](github.com/littlekitacho/ircbot/issues/new) for a feature request.
+None yet.  Create an [issue](https://www.github.com/LittleKitacho/ircbot/issues/new) if you would wish to suggest a feature.
 
 ## Ditched
 Nothing yet.
